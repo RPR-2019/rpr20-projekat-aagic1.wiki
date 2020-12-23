@@ -4,7 +4,7 @@ Tema projekta: "Elektronska kuharica"
 Pitanja: 
 1. - Koje vrste korisnika aplikacija treba podržavati? 
    - Treba li postojati administrator koji nadgleda sistem i po potrebi može manipulisati (editovati/brisati) 
- recepte koje su objavili drugi korsinici?
+ recepte koje su objavili drugi korsinici, sankcionisati druge korisnike...?
    - Koje mogućnosti imaju prijavljeni korisnici?
    - Mogu li neprijavljeni korisnici imati pristup aplikaciji u statusu gosta(guest)?
  Da li možete navesti kratak opis o mogućnostima i ograničenjima za svaku vrstu korisnika?  
@@ -22,9 +22,11 @@ Pitanja:
 
 6. Da li želite imati mogućnost pretrage recepata? Treba li omogućiti pretragu na osnovu izabranih 
  kriterija/filtera? Ako je odgovor potrvrdan, na osnovu kojih kriterija želite vršiti pretraživanje (ocjena, vrsta, 
- težini pripreme, vremenu...)?
-
-7. Kako treba izgledati naslovna strana aplikacije?  
+ težina pripreme, vrijeme, autor...)?  
 
 8. Da li svaki korsnik ima svoj profil koji može biti pregledan od strane drugih korisnika? Koji podaci su vidljivi, 
- a koji skriveni od drugih korisnika?
+ a koji skriveni od drugih korisnika? 
+
+9. 
+
+10. Molimo vas da navedete i opišete sve zahtjeve i želje koje nisu spomenute u pitanjima.
