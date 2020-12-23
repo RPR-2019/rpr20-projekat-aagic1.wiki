@@ -21,10 +21,10 @@ Pitanja:
  datum, autora? Ili još nešto što nije navedeno? Koji je redoslijed prikaza navedenih podataka?
 
 6. Da li želite imati mogućnost pretrage recepata? Treba li omogućiti pretragu na osnovu izabranih 
- kriterija/filtera? Ako je odgovor potrvrdan, koje filtere treba uključiti u aplikaciju (klučna riječ, ocjena, vrsta recepta, težina, vrijeme pripreme, autor...)?  
+ kriterija/filtera? Npr. na osnovu: klučne riječi, ocjene, vrste recepte, težine pripreme, vremena pripreme, 
+ autora...)?  
 
-7. Treba li recept da sadrži tagove/ključne riječi, na osnovu kojih bi se olakšalo pretraživanje recepata? 
-
+7. Treba li recept da sadrži određene tagove/ključne riječi, na osnovu kojih bi se olakšalo pretraživanje recepata? 
 
 8. Da li svaki korisnik ima svoj profil koji može biti pregledan od strane drugih korisnika? Koji podaci su vidljivi, a koji skriveni od drugih korisnika? 
 
