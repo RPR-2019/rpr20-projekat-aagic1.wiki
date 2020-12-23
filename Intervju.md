@@ -8,7 +8,7 @@ Pitanja:
   - Koje mogućnosti imaju prijavljeni korisnici?
   - Mogu li neprijavljeni korisnici imati pristup aplikaciji u statusu gosta(guest)?
 
-  Da li možete navesti kratak opis o mogućnostima i ograničenjima za svaku vrstu korisnika?  
+   Da li možete navesti kratak opis o mogućnostima i ograničenjima za svaku vrstu korisnika?  
 
 2. Treba li recepte svrstati u različite kategorije na osnovu vrste recepta (glavno jelo, predjelo, desert...) ili neke druge osobine?
 
