@@ -12,8 +12,7 @@ Pitanja:
 
 2. Treba li recepte svrstati u različite kategorije na osnovu vrste recepta (glavno jelo, predjelo, desert...) ili neke druge osobine?
 
-3. Treba li da postoji opcija za ocjenjivanje i komentarisanje recepta? Da li korisnici sa boljim ocjenama imaju 
- određene privilegije?
+3. Treba li da postoji opcija za ocjenjivanje i komentarisanje recepta? Da li korisnici sa boljim ocjenama imaju određene privilegije ili značku koja simbolizira dobar uspjeh?
 
 4. Koje su osnovne stavke koji svaki recept treba da sadrži? 
 
@@ -29,3 +28,5 @@ Pitanja:
 8. Da li svaki korisnik ima svoj profil koji može biti pregledan od strane drugih korisnika? Koji podaci su vidljivi, a koji skriveni od drugih korisnika? 
 
 9. Molimo vas da navedete i opišete sve zahtjeve i želje koje nisu spomenute u pitanjima. 
+
+10. Možete li u nekoliko rečenica opisati kako Vi zamišljate da bi ova aplikacija trebala raditi, uzimajući u obzir sve navedene zahtjeve? 
