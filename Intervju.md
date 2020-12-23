@@ -29,4 +29,4 @@ Pitanja:
 
 9. Molimo vas da navedete i opišete sve zahtjeve i želje koje nisu spomenute u pitanjima. 
 
-10. Možete li u nekoliko rečenica opisati kako Vi zamišljate da bi ova aplikacija trebala raditi, uzimajući u obzir sve navedene zahtjeve? 
+10. Možete li u nekoliko rečenica opisati Vašu zamisao kako aplikacija treba da radi, uzimajući u obzir sve navedene zahtjeve? 
